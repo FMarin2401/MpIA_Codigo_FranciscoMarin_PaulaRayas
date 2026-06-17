@@ -16,6 +16,5 @@ El proyecto requiere **Python 3.10+**. Las dependencias principales (como `numpy
 Para instalar el entorno, clona el repositorio y ejecuta:
 ```bash
 pip install -r requirements.txt
-
-
-
+```
+Gracias
