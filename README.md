@@ -1,42 +1,21 @@
-Simulador SIR y FastSIR en redes
+# Simulador SIR y FastSIR en Redes Complejas
 
-Este codigo sirve para simular la propagacion de una Fake New o un agente viral, sirviendo de guia para simular situaciones de la vida real
+## Descripción
+Este proyecto implementa modelos epidemiológicos (SIR y FastSIR) sobre estructuras de redes. El código permite simular la propagación de un agente viral o la difusión de *Fake News*, sirviendo como herramienta de análisis para modelar dinámicas de contagio en situaciones de la vida real.
 
-Requerimientos:
-Python 3.10
-numpy
-matplotlib
-matplotlib.pyplot
-matplotlib.animation
+## Arquitectura del Código
+El proyecto está modularizado en el directorio `src/` para separar las responsabilidades matemáticas y visuales:
+* `main.py`: Orquestador principal de la simulación.
+* `modelos.py`: Lógica y ecuaciones de los modelos SIR y FastSIR.
+* `redes.py`: Generación y gestión de las topologías de red.
+* `visualizacion.py`: Herramientas y animaciones para el análisis de la propagación.
 
-Instalacion:
+## Requisitos e Instalación
+El proyecto requiere **Python 3.10+**. Las dependencias principales (como `numpy` y `matplotlib`) están listadas en el archivo de requerimientos. 
 
-git clone ...
-cd proyecto
+Para instalar el entorno, clona el repositorio y ejecuta:
+```bash
 pip install -r requirements.txt
 
-Uso:
 
-Se ejecuta en: python main.py 
-
-Parametros de ejemplo: --n 150 --beta 1.0 --gamma 0.1
-
-Estructura del proyecto:
-
-Proyecto_SIR/
-│
-├── src/
-│   ├── main.py
-│   ├── modelos.py
-	├── redes.py
-│   ├── visualizacion.py
-│
-├── README.md
-└── requirements.txt
-
-Resultados:
-
-Debe mostrar graficas acerca del comportamiento SIR y una simulacion de como se van moviendo los grafos.
-
-![alt text](image.png)
 
