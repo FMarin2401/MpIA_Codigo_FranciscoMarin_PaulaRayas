@@ -1,5 +1,2 @@
-numpy
-matplotlib
-matplotlib.pyplot
-matplotlib.animation
-
+numpy = 1.26.1
+matplotlib = 3.8.1
